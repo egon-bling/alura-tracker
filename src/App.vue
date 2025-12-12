@@ -4,7 +4,8 @@
       <BarraLateral />
     </div>
     <div class="column is-three-quarter">
-      <Formulario />  
+      <Formulario /> 
+      <!-- lista de tarefas -->
     </div>
   </main>
 </template>
