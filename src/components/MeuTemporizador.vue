@@ -19,6 +19,7 @@
 <script lang="ts">
 import { defineComponent } from 'vue';
 import MeuCronometro from './MeuCronometro.vue';
+
 export default defineComponent({
     name: 'MeuTemporizador',
     emits: ['aoTemporizadorFinalizado'],
